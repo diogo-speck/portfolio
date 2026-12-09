@@ -10,7 +10,7 @@ tags:
 ---
 
 ### About the project
-Confitto is a web application featured as one of the portfolio projects. Its interface was built using Angular and includes the compiled files required to run the application directly in the browser.
+Confitto is a web application featured as one of the portfolio projects. Its interface was built using Angular and the application is deployed on Vercel, accessible directly in the browser.
 
 ### Technologies
 - Angular: web application framework.
@@ -19,7 +19,3 @@ Confitto is a web application featured as one of the portfolio projects. Its int
 
 ### Access the project
 [**Open Confitto**](https://confitto-web.vercel.app)
-
-[View the version hosted in the portfolio](/portfolio/confitto/)
-
-[View source code on GitHub](https://github.com/diogo-speck/portfolio/tree/main/confitto)

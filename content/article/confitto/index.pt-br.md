@@ -11,7 +11,7 @@ tags:
 
 ## Sobre o projeto
 
-O Confitto é uma aplicação web disponibilizada como um dos projetos do portfólio. Sua interface foi construída com Angular e reúne os arquivos compilados necessários para executar a aplicação no navegador.
+O Confitto é uma aplicação web disponibilizada como um dos projetos do portfólio. Sua interface foi construída com Angular e a aplicação está publicada na Vercel, podendo ser acessada direto no navegador.
 
 ## Tecnologias
 
@@ -22,7 +22,3 @@ O Confitto é uma aplicação web disponibilizada como um dos projetos do portf�
 ## Acessar o projeto
 
 [**Abrir Confitto**](https://confitto-web.vercel.app)
-
-[Ver versão hospedada no portfólio](/portfolio/confitto/)
-
-[Ver código-fonte no GitHub](https://github.com/diogo-speck/portfolio/tree/main/confitto)

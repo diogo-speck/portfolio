@@ -23,14 +23,10 @@ defaultContentLanguageInSubdir = false
     source = "static"
     target = "static"
 
-  # Inclui os projetos sem mover seus diretórios originais
+  # Inclui o projeto sem mover seu diretório original
   [[module.mounts]]
     source = "adventure-time"
     target = "static/adventure-time"
-
-  [[module.mounts]]
-    source = "confitto"
-    target = "static/confitto"
 
 
 # ============================================================

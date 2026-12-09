@@ -17,6 +17,7 @@ Tenho estudado e desenvolvido projetos utilizando:
 - **Python:** automação, lógica de programação e manipulação de dados.
 - **C++:** algoritmos, estruturas de dados e desenvolvimento de jogos.
 - **Java:** programação orientada a objetos e desenvolvimento de aplicações.
+- **Angular e TypeScript:** desenvolvimento de aplicações web.
 - **HTML, CSS e JavaScript:** desenvolvimento web.
 
 ## Formação e interesses
