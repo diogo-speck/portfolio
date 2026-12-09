@@ -17,6 +17,7 @@ I have been studying and building projects using:
 - **Python:** automation, programming logic, and data manipulation.
 - **C++:** algorithms, data structures, and game development.
 - **Java:** object-oriented programming and application development.
+- **Angular and TypeScript:** web application development.
 - **HTML, CSS, and JavaScript:** web development.
 
 ## Education and Interests
