@@ -29,6 +29,10 @@ A versão web do jogo está publicada e jogável no navegador, no celular e no d
 
 [**Jogar a versão web**](https://diogo-speck.github.io/facepalm/web/)
 
+A release v1.0 também está disponível para download, com o jogo completo para jogar offline:
+
+[**Baixar a release v1.0**](https://github.com/diogo-speck/facepalm/releases/tag/v1.0)
+
 O backend (APIs REST e persistência) segue em planejamento, e a aplicação Android nativa continua em desenvolvimento. Os próximos passos incluem autenticação, sincronização e classificação de jogadores.
 
 [Ver código-fonte no GitHub](https://github.com/diogo-speck/facepalm)
