@@ -1,7 +1,7 @@
 ---
 title: "FacePalm Game"
 date: 2026-10-26
-description: "An experimental clicker game for Android and Web exploring full-stack development and mobile device sensor integration."
+description: "An experimental clicker game for Android and Web, with a playable web version published on GitHub Pages."
 tags:
   - Java
   - Android
@@ -23,10 +23,12 @@ The project combines a native Android application written in Java, a backend for
 - **PostgreSQL:** relational data persistence.
 - **HTML, CSS, and JavaScript:** web interface.
 
-## Next steps
+## Current status
 
-The roadmap includes implementing the click system, exploring smartphone hardware sensors, developing additional gameplay features, and integrating features such as authentication, synchronization, and a player leaderboard.
+The web version of the game is published and playable in the browser, on mobile and desktop: tap (+1), shake (+5) and facepalm (+10), shop, missions, achievements and themes. The web version code is on the repository's `main` branch, hosted on GitHub Pages.
 
-The project is under development. Its repository contains the code and the plan for future improvements.
+[**Play the web version**](https://diogo-speck.github.io/facepalm/web/)
+
+The backend (REST APIs and persistence) is still in planning, and the native Android app remains under development. Next steps include authentication, synchronization and a player leaderboard.
 
 [View source code on GitHub](https://github.com/diogo-speck/facepalm)

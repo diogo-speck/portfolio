@@ -18,6 +18,8 @@ Confitto is a web application featured as one of the portfolio projects. Its int
 - HTML and CSS: structure and visual presentation.
 
 ### Access the project
-[**Open Confitto**](/portfolio/confitto/)
+[**Open Confitto**](https://confitto-web.vercel.app)
+
+[View the version hosted in the portfolio](/portfolio/confitto/)
 
 [View source code on GitHub](https://github.com/diogo-speck/portfolio/tree/main/confitto)

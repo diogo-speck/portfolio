@@ -21,6 +21,8 @@ O Confitto é uma aplicação web disponibilizada como um dos projetos do portf�
 
 ## Acessar o projeto
 
-[**Abrir Confitto**](/portfolio/confitto/)
+[**Abrir Confitto**](https://confitto-web.vercel.app)
+
+[Ver versão hospedada no portfólio](/portfolio/confitto/)
 
 [Ver código-fonte no GitHub](https://github.com/diogo-speck/portfolio/tree/main/confitto)
