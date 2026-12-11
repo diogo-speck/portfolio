@@ -29,4 +29,8 @@ The goal is to turn digital logic concepts into a practical tool, allowing users
 
 The project could evolve into a visual interface for representing logic gates and making expression exploration more interactive.
 
+## Access the project
+
+[**Open CircoLogicLab**](https://diogospeck.streamlit.app/)
+
 [View source code on GitHub](https://github.com/diogo-speck/estudoPython/tree/main/CircoLogicLab)
