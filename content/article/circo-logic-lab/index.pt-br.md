@@ -29,4 +29,8 @@ A proposta é transformar conceitos de lógica digital em uma ferramenta prátic
 
 O projeto pode evoluir com uma interface visual para representar portas lógicas e facilitar a exploração interativa das expressões.
 
+## Acessar o projeto
+
+[**Abrir o CircoLogicLab**](https://diogospeck.streamlit.app/)
+
 [Ver código-fonte no GitHub](https://github.com/diogo-speck/estudoPython/tree/main/CircoLogicLab)
